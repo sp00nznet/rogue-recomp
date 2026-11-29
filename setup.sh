@@ -28,7 +28,7 @@ want() { case ",$TARGETS," in *,$1,*) return 0 ;; esac; return 1; }
 say()  { printf '%s\n' "$*"; }
 step() { printf '\n\033[36m[%s/%s] %s\033[0m\n' "$1" "$N" "$2"; }
 fail() { printf '\n\033[31mSetup stopped: %s\033[0m\n' "$*" >&2; exit 1; }
-N=3; want pc && N=$((N + 1)); want 3ds && N=$((N + 1))
+N=4; want pc && N=$((N + 1)); want 3ds && N=$((N + 1))
 want pc || want 3ds || fail "no target: --targets pc, 3ds or pc,3ds"
 PCR=${PCRECOMP_HOME:-$ROOT/../pcrecomp}
 FILES="ROGUE.EXE ROGUE.PIC ROGUE.SCR"

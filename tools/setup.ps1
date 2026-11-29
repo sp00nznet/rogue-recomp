@@ -15,7 +15,7 @@ $Log = Join-Path $Root 'setup.log'
 Set-Location $Root
 $T = @($Targets -split '[,\s]+' | Where-Object { $_ } | ForEach-Object { if ($_ -eq 'windows') { 'pc' } else { $_ } })
 $WantPc = $T -contains 'pc'; $Want3ds = $T -contains '3ds'
-$Steps = 3 + [int]$WantPc + [int]$Want3ds
+$Steps = 4 + [int]$WantPc + [int]$Want3ds
 $Files = 'ROGUE.EXE', 'ROGUE.PIC', 'ROGUE.SCR'
 $ExeSha = 'FC81F9B5AD56BDC92493D9732D2E7140FB2D77B9B627BD81ED2ADDCAA7968109'   # the Steam release's ROGUE.EXE
 
