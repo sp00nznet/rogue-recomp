@@ -1,0 +1,17 @@
+# The installer for this commit, for Windows and Linux (recomp-launcher with
+# launcher/launcher.json). Run by hand while the repo is private (REPO_RULES s.8):
+#   gh workflow run installer.yml
+name: installer
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  installer:
+    uses: sp00nznet/recomp-launcher/.github/workflows/installer.yml@main
+    with:
+      name: Rogue-Recomp-Installer
+      platforms: windows linux

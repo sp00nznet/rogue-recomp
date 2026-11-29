@@ -1,0 +1,23 @@
+{
+  "title": "Rogue",
+  "repo": "sp00nznet/rogue-recomp",
+  "accent": "#AA0000",
+  "note": {
+    "windows": "Needs your own copy of Rogue (the Steam release, app 1443430, is found by itself; or choose the folder holding ROGUE.EXE). The build takes a minute or two. Python, Git, CMake and the Visual Studio Build Tools (about 3 GB) are installed if they are missing. The 3DS build runs in Docker (it must be installed and running).",
+    "default": "Needs your own copy of Rogue (the Steam release, app 1443430, is found by itself; or choose the folder holding ROGUE.EXE). The build takes a minute or two and needs a C compiler, CMake and SDL2 from your package manager; if any are missing it says which, with the command to install them. The 3DS build runs in Docker (it must be installed and running) or with devkitPro."
+  },
+  "game": {
+    "name": "Rogue",
+    "files": ["ROGUE.EXE"]
+  },
+  "sources": [{ "repo": "sp00nznet/pcrecomp", "ref": "main", "dir": "pcrecomp" }],
+  "setup": {
+    "windows": ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "tools\\setup.ps1", "-Yes", "-Game", "{game}", "-Targets", "{choices}"],
+    "default": ["bash", "setup.sh", "--yes", "--game-dir", "{game}", "--targets", "{choices}"]
+  },
+  "play": "Rogue (recomp).*",
+  "choices": [
+    { "id": "pc", "label": "This computer", "note": "Windows, Linux or macOS, in a window" },
+    { "id": "3ds", "label": "Nintendo 3DS", "note": ".3dsx for the Homebrew Launcher · Docker, 2.1 GB" }
+  ]
+}

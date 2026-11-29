@@ -1,0 +1,17 @@
+# Your game files, everything derived from them (the lifted C), and builds are never committed.
+game/
+work/
+saves/
+build/
+build-*/
+3ds-sd/
+/screenshots/
+__pycache__/
+*.exe
+*.dll
+*.log
+*.bmp
+*.wav
+*.png
+!docs/**/*.png
+* (recomp).*
