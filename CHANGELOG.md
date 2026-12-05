@@ -6,7 +6,7 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
-## [0.1.0] - 2026-11-29
+## [0.1.0] - 2026-12-04
 
 ### Added
 - `tools/lift.py`: lifts the Steam release's `ROGUE.EXE` (Aztec C86, small model) to C with
@@ -24,4 +24,4 @@ All notable changes to this project are documented here. The format follows
   keyboard. It runs in Azahar.
 - `Setup.cmd` / `tools/setup.ps1` and `setup.sh`: find Rogue in the Steam library, copy the three
   files, lift, and build for `pc` and/or `3ds`. Also `launcher/launcher.json` and the installer
-  workflow (run by hand while the repo is private).
+  workflow (it builds on pushes and `v*` tags).

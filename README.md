@@ -22,6 +22,13 @@ the DOS `ROGUE.EXE`, `ROGUE.PIC` and `ROGUE.SCR`. Nothing from the game is in
 this repository or downloaded for you. Everything is built on your machine from
 your copy, and the lifted C goes into the gitignored `work/`.
 
+### The installer
+
+Download the installer for your system from the
+[latest release](https://github.com/sp00nznet/rogue-recomp/releases/latest) and run
+it. It finds your copy (or asks for the folder), downloads this repository and
+builds it with the setup script below, so the result is the same.
+
 ### The setup scripts
 
 1. Download this repository (the green **Code** button, then **Download ZIP**) and unzip it.
